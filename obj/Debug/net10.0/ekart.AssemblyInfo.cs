@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ekart")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10807d66cdd27fe3f1cc64f288564d8988fecd5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e04cb4aed25941737f1551adf754f393a2d395d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ekart")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ekart")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

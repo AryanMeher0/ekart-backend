@@ -1,28 +1,40 @@
 using ekart.Models;
-using ekart.Repositories;
+// using ekart.Repositories;
 
 namespace ekart.Services
 {
     public class CartService : ICartService
     {
-        private readonly ICartRepository _cartRepository;
-        private readonly IProductRepository _productRepository;
+        // private readonly ICartRepository _cartRepository;
+        // private readonly IProductRepository _productRepository;
 
-        public CartService(ICartRepository cartRepository, IProductRepository productRepository)
-        {
-            _cartRepository = cartRepository;
-            _productRepository = productRepository;
-        }
-
+        // public CartService(ICartRepository cartRepository, IProductRepository productRepository)
+        // {
+        //     _cartRepository = cartRepository;
+        //     _productRepository = productRepository;
+        // }
+        private static Dictionary<int, Cart> _carts = new Dictionary<int, Cart>();
         public Cart AddToCart(int userId, int productId, int quantity)
         {
-            var cart = _cartRepository.GetCart(userId);
+            if (!_carts.ContainsKey(userId))
+            {
+                _carts[userId] = new Cart
+                {
+                    UserId = userId,
+                    Items = new List<CartItem>(),
+                    TotalAmount = 0
+                };
+            }
 
-            var product = _productRepository.GetAllProducts()
-                .FirstOrDefault(p => p.ProductId == productId);
+            var cart = _carts[userId];
 
-            if (product == null)
-                throw new Exception("Product not found");
+            // 🔴 FAKE product (since no repo)
+            var product = new Product
+            {
+                Id = productId,
+                Name = "Sample Product",
+                Price = 100
+            };
 
             var existingItem = cart.Items
                 .FirstOrDefault(i => i.ProductId == productId);
@@ -35,17 +47,14 @@ namespace ekart.Services
             {
                 cart.Items.Add(new CartItem
                 {
-                    ProductId = product.ProductId,
-                    ProductName = product.ProductName,
+                    ProductId = product.Id,
+                    ProductName = product.Name,
                     Price = product.Price,
                     Quantity = quantity
                 });
             }
 
-            // 🔥 Recalculate total
             cart.TotalAmount = cart.Items.Sum(i => i.Price * i.Quantity);
-
-            _cartRepository.SaveCart(cart);
 
             return cart;
         }

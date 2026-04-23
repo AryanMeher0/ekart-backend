@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using ekart.Services;
+using ekart.DTOs;
 
 namespace ekart.Controllers
 {
@@ -7,17 +8,24 @@ namespace ekart.Controllers
     [Route("api/products")]
     public class ProductController : ControllerBase
     {
-        private readonly IProductService _productService;
+        private readonly ProductService _productService;
 
-        public ProductController(IProductService productService)
+        public ProductController(ProductService productService)
         {
             _productService = productService;
         }
 
-        [HttpGet]
-        public IActionResult GetAllProducts()
+        [HttpPost]
+        public IActionResult AddProduct(CreateProductRequest request, [FromQuery] string role)
         {
-            var products = _productService.GetAllProducts();
+            _productService.AddProduct(request, role);
+            return Ok(new { message = "Product added successfully" });
+        }
+
+        [HttpGet]
+        public IActionResult GetProducts()
+        {
+            var products = _productService.GetProducts();
             return Ok(products);
         }
     }

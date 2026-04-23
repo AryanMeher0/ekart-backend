@@ -1,11 +1,7 @@
+C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.exe
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\appsettings.json
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.staticwebassets.endpoints.json
-C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.exe
-C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.deps.json
-C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.runtimeconfig.json
-C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.dll
-C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.pdb
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\Azure.Core.dll
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\Azure.Identity.dll
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\Humanizer.dll
@@ -137,5 +133,9 @@ C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\ekart.
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\ekart.dll
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\refint\ekart.dll
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\ekart.pdb
+C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.deps.json
+C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.runtimeconfig.json
+C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.dll
+C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\bin\Debug\net10.0\ekart.pdb
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\ekart.genruntimeconfig.cache
 C:\Users\aryan\OneDrive\Documents\capgemini\ekart\ekart\obj\Debug\net10.0\ref\ekart.dll
