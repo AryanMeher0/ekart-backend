@@ -61,7 +61,10 @@ namespace ekart.Services
 
         public Cart RemoveFromCart(int userId, int productId)
         {
-            var cart = _cartRepository.GetCart(userId);
+            if (!_carts.ContainsKey(userId))
+                throw new Exception("Cart not found");
+
+            var cart = _carts[userId];
 
             var item = cart.Items.FirstOrDefault(i => i.ProductId == productId);
 
@@ -70,7 +73,6 @@ namespace ekart.Services
                 cart.Items.Remove(item);
             }
 
-            // 🔥 Recalculate total
             cart.TotalAmount = cart.Items.Sum(i => i.Price * i.Quantity);
 
             return cart;

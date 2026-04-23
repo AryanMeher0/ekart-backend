@@ -5,7 +5,7 @@ namespace ekart.DTOs
     public class AddToCartRequest
     {
         [Required]
-        public string UserEmail { get; set; }
+        public required string UserEmail { get; set; }
 
         [Required]
         public int ProductId { get; set; }
